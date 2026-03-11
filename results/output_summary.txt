@@ -1,0 +1,29 @@
+HYDROGEN AIRCRAFT CALCULATION RESULTS
+
+Mass Flow
+---------
+Fan mass flow: 170 kg/s
+Core mass flow: 17 kg/s
+
+Engine Performance
+------------------
+Thrust: 17850 N
+Fuel flow rate: 0.238 kg/s
+TSFC: 1.33e-05
+
+Mission Fuel
+------------
+Total hydrogen fuel required: 1713.6 kg
+
+Hydrogen Energy
+---------------
+Energy required: 2.05632e11 J
+
+Hydrogen Tank
+-------------
+Tank structural mass: 514.08 kg
+Tank volume: 24.1 m³
+
+Aircraft CG
+-----------
+Approximate CG location: (value from your output) m from nose
