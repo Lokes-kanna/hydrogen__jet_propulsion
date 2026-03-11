@@ -1,0 +1,32 @@
+HYDROGEN AIRCRAFT CONCEPT PARAMETERS
+
+Mass Flow Parameters
+--------------------
+Total mass flow (m_tot) = 187 kg/s
+Bypass ratio (BPR) = 10
+
+Velocity Assumptions
+--------------------
+Fan exit velocity (v_fan) = 320 m/s
+Core exit velocity (v_core) = 600 m/s
+Aircraft flight speed (v_af) = 250 m/s
+
+Fuel Parameters
+---------------
+Fuel-air ratio (FAR) = 0.014
+Mission time = 7200 s
+
+Hydrogen Properties
+-------------------
+Lower heating value (LHV) = 120 MJ/kg
+Liquid hydrogen density = 71 kg/m³
+
+Tank Assumptions
+----------------
+Hydrogen tank structural mass = 30% of hydrogen fuel mass
+Tank location = top of fuselage (15 m from nose)
+
+Aircraft Mass Assumptions
+-------------------------
+Fuselage + payload mass = 8000 kg
+Engine mass = 2000 kg
